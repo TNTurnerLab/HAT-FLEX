@@ -17,9 +17,10 @@ HAT-FLEX is a caller-agnostic, drop-in trio DNV detection tool that operates dir
 
 ---
 
-For reference, HAT is our original de novo variant calling tool and it begins with the CRAM or BAM files for each trio members. It is available here: https://github.com/tnturnerlab/HAT. If using **HAT** or **HAT-FLEX**, please cite our HAT paper:
+If using **HAT-FLEX**, please cite our preprint detailing the **HAT-FLEX** method:
 
-Ng JK, Turner TN. HAT: de novo variant calling for highly accurate short-read and long-read sequencing data. Bioinformatics. 2024 Jan 2;40(1):btad775. doi: 10.1093/bioinformatics/btad775. PMID: 38175776; PMCID: PMC10777354.
+De Novo Variation in Autism by Sex and Diagnostic Status in 41,367 Parent-Child Trios. Tychele N. Turner. medRxiv 2026.01.26.26344889; doi: [https://doi.org/10.64898/2026.01.26.26344889](https://doi.org/10.64898/2026.01.26.26344889).
+
 
 Already have DNVs and looking to QC them? Check out our tool acorn at: https://github.com/TNTurnerLab/acorn. If using **acorn**, please cite our paper:
 
