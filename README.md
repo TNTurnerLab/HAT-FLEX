@@ -17,14 +17,13 @@ HAT-FLEX is a caller-agnostic, drop-in trio DNV detection tool that operates dir
 
 ---
 
-If using **HAT-FLEX**, please cite our preprint detailing the **HAT-FLEX** method:
+If using **HAT-FLEX**, please cite our publication detailing the **HAT-FLEX** method:
 
-De Novo Variation in Autism by Sex and Diagnostic Status in 41,367 Parent-Child Trios. Tychele N. Turner. medRxiv 2026.01.26.26344889; doi: [https://doi.org/10.64898/2026.01.26.26344889](https://doi.org/10.64898/2026.01.26.26344889).
-
+Turner TN. Sex-aware genome-wide assessment of de novo variants in autism across coding and noncoding regions. Hum Genomics. 2026 Apr 24;20(1):94. doi: [10.1186/s40246-026-00961-8](https://link.springer.com/article/10.1186/s40246-026-00961-8). PMID: [42032772](https://pubmed.ncbi.nlm.nih.gov/42032772/); PMCID: [PMC13248286](https://pmc.ncbi.nlm.nih.gov/articles/PMC13248286/).
 
 Already have DNVs and looking to QC them? Check out our tool acorn at: https://github.com/TNTurnerLab/acorn. If using **acorn**, please cite our paper:
 
-Turner TN. Acorn: an R package for de novo variant analysis. BMC Bioinformatics. 2023 Sep 2;24(1):330. doi: 10.1186/s12859-023-05457-z. PMID: 37660114; PMCID: PMC10475174.
+Turner TN. Acorn: an R package for de novo variant analysis. BMC Bioinformatics. 2023 Sep 2;24(1):330. doi: [10.1186/s12859-023-05457-z](https://link.springer.com/article/10.1186/s12859-023-05457-z). PMID: [37660114](https://pubmed.ncbi.nlm.nih.gov/37660114/); PMCID: [PMC10475174](https://pmc.ncbi.nlm.nih.gov/articles/PMC10475174/).
 
 ---
 
